@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+    font-family: Arial;
+    background: #111;
+    color: white;
+    height:100vh;
+    overflow: hidden;
+}
+
+button{
+    position: absolute;
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: white;
+    color: black;
+}
